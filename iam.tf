@@ -9,7 +9,7 @@ resource "google_service_account" "app" {
 # specific bucket was planned but not implemented before go-live
 resource "google_project_iam_member" "app_storage" {
   project = var.project_id
-  role    = "roles/storage.admin"
+  role = "roles/storage.objectViewer"
   member  = "serviceAccount:${google_service_account.app.email}"
 }
 
