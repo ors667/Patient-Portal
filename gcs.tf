@@ -13,7 +13,7 @@ resource "google_storage_bucket" "patient_documents" {
   uniform_bucket_level_access = true
 
   versioning {
-    enabled = true
+    enabled = false
   }
 
   lifecycle_rule {
